@@ -29,12 +29,32 @@
 
 ## 4. 생성되는 결과 파일
 
+분석 결과는 `Results` 폴더에 저장되며, CSV 파일과 그래프 파일을 통해 제한효소별 분석 결과를 확인할 수 있다.
+
+### 4.1 그래프 파일
+
 | 파일명 | 내용 |
 |---|---|
-| restriction_summary.csv | 플라스미드별 제한효소 분석 요약 |
-| fragment_lengths.csv | 제한효소별 예상 DNA 절편 길이 |
-| site_count_comparison.png | 제한효소별 절단 부위 개수 비교 |
-| site_density_comparison.png | kb당 절단 부위 밀도 비교 |
+| [01_cut_counts.png](../Results/01_cut_counts.png) | 제한효소별 절단 부위 개수 비교 |
+| [02_restriction_density.png](../Results/02_restriction_density.png) | DNA 1 kb당 제한효소 절단 부위 밀도 비교 |
+| [03_fragement_distribution.png](../Results/03_fragement_distribution.png) | 제한효소별 예상 DNA 절편 길이 분포 |
+
+### 4.2 분석 데이터 파일
+
+| 파일명 | 내용 |
+|---|---|
+| [cut_count_table.csv](../Results/cut_count_table.csv) | 제한효소별 절단 부위 개수 데이터 |
+| [density_table.csv](../Results/density_table.csv) | 제한효소별 절단 부위 밀도 데이터 |
+| [fragment_lengths.csv](../Results/fragment_lengths.csv) | 플라스미드별 예상 DNA 절편 길이 |
+| [restriction_summary.csv](../Results/restriction_summary.csv) | 플라스미드별 제한효소 분석 종합 결과 |
+
+### 4.3 분석 코드
+
+| 파일명 | 내용 |
+|---|---|
+| [make_graphs.py](../make_graphs.py) | 분석 결과 CSV 데이터를 이용한 그래프 생성 코드 |
+
+생성된 그래프와 CSV 파일은 제한효소별 절단 패턴을 비교하고 분석 결과를 시각적으로 확인하는 데 활용한다.
 
 ## 5. 코드 실행
 
