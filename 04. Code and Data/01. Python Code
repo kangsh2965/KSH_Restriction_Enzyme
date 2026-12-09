@@ -1,0 +1,47 @@
+# Python Code
+
+## 1. 분석 코드 개요
+
+본 프로젝트에서는 Python을 이용하여 세균 유래 플라스미드 DNA의 제한효소 절단 부위를 분석하였다.
+
+분석에는 Biopython 라이브러리를 사용하였으며, EcoRI, BamHI, HindIII 세 가지 제한효소를 대상으로 인식 서열의 위치와 개수를 확인하였다.
+
+분석 코드는 FASTA 형식의 DNA 서열을 입력받아 제한효소별 절단 부위, 절단 횟수, 절단 부위 밀도 및 예상 DNA 절편 길이를 계산한다.
+
+## 2. 사용한 라이브러리
+
+| 라이브러리 | 주요 기능 |
+|---|---|
+| Biopython | DNA 서열 처리 및 제한효소 절단 위치 분석 |
+| pandas | 분석 결과 정리 및 CSV 파일 생성 |
+| matplotlib | 분석 결과 그래프 작성 |
+| pathlib | 파일 및 폴더 경로 관리 |
+
+## 3. 분석 과정
+
+1. FASTA 파일에서 DNA 염기서열을 불러온다.
+2. metadata.csv에서 세균 종명, 플라스미드명, accession 및 DNA topology 정보를 확인한다.
+3. EcoRI, BamHI, HindIII의 인식 서열을 기준으로 절단 위치를 탐색한다.
+4. 제한효소별 인식 부위 수와 절단 부위 밀도를 계산한다.
+5. 원형 또는 선형 DNA의 구조를 고려하여 예상 절편 길이를 계산한다.
+6. 분석 결과를 CSV 파일로 저장한다.
+7. 제한효소별 절단 횟수와 절단 부위 밀도를 그래프로 시각화한다.
+
+## 4. 생성되는 결과 파일
+
+| 파일명 | 내용 |
+|---|---|
+| restriction_summary.csv | 플라스미드별 제한효소 분석 요약 |
+| fragment_lengths.csv | 제한효소별 예상 DNA 절편 길이 |
+| site_count_comparison.png | 제한효소별 절단 부위 개수 비교 |
+| site_density_comparison.png | kb당 절단 부위 밀도 비교 |
+
+## 5. 코드 실행
+
+분석 코드를 실행하기 위해 FASTA 파일과 metadata.csv를 준비한 뒤 Python 환경에서 다음 명령어를 입력한다.
+
+```bash
+플라스미드 제한효소 분석 코드.py
+```
+
+분석이 완료되면 results 폴더에 CSV 파일과 그래프가 생성된다.
