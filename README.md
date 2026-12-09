@@ -46,21 +46,21 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명한다.
 
 ## 4. Analysis Information
 
-| Category | Description |
+| 항목 | 내용 |
 |---|---|
-| Analysis Target | Bacterial plasmids |
-| Number of Plasmids | 30 |
-| Data Source | NCBI |
-| Sequence Format | FASTA, GenBank |
-| DNA Topology | Circular DNA |
-| Analysis Method | In Silico Analysis |
-| Programming Language | Python |
+| 분석 대상 | Bacterial plasmids |
+| 플라스미드의   | 30 |
+| 데이터 출처 | NCBI |
+| 서열 파일 형식 | FASTA, GenBank |
+| DNA 구조 | Circular DNA |
+| 분석 방법 | In Silico Analysis |
+| 프로그래밍 언어 | Python |
 
 ### Restriction Enzymes
 
 본 프로젝트에서는 다음 세 가지 제한효소를 사용하였다.
 
-| Restriction Enzyme | Recognition Sequence |
+| 제한효소 | 인식 서열 |
 |---|---|
 | EcoRI | GAATTC |
 | BamHI | GGATCC |
@@ -83,7 +83,7 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명한다.
 
 총 30개의 플라스미드를 분석한 결과, 제한효소별 절단 횟수에 차이가 나타났다.
 
-| Restriction Enzyme | Total Cut Sites | Average Cut Sites per Plasmid |
+| 제한효소 | 전체 절단 횟 | 플라스미드당 평균 절단 횟수 |
 |---|---:|---:|
 | EcoRI | 138 | 4.60 |
 | BamHI | 98 | 3.27 |
@@ -99,7 +99,7 @@ HindIII는 전체 절단 횟수가 147회로 가장 많았으며, BamHI는 98회
 
 본 프로젝트에서는 다음 도구와 Python 라이브러리를 사용하였다.
 
-| Tool / Library | Purpose |
+| 도구 / 라이브러리 | 주요 기능ㅇ |
 |---|---|
 | Python | Data processing and analysis |
 | Biopython | Biological sequence analysis |
