@@ -18,31 +18,45 @@
 
 ## 3. Project Structure
 
-본 프로젝트는 DNA와 플라스미드의 기본 개념부터 제한효소의 작용 원리, In Silico 분석 방법 및 실제 분석 결과까지 단계별로 구성되어 있다.
+본 프로젝트는 DNA와 플라스미드의 기본 개념부터 제한효소의 작용 원리, In Silico 분석 방법, Python 코드 및 실제 분석 결과까지 단계별로 구성되어 있다.
 
 ### 01. DNA and Plasmid
 
 DNA와 플라스미드의 기본적인 구조 및 특징을 설명한다.
 
-- [01. DNA](<01. DNA and Plasmid/01. DNA>)
-- [02. Plasmid](<01. DNA and Plasmid/02. Plasmid>)
+- [01. DNA](<01. DNA and Plasmid/01. DNA.md>)
+- [02. Plasmid](<01. DNA and Plasmid/02. Plasmid.md>)
 
 ### 02. Restriction Enzymes
 
 제한효소의 기본 개념과 DNA 인식 및 절단 원리, 절단 위치와 절편 분석 방법을 설명한다.
 
-- [01. Restriction Enzyme](<02. Restriction Enzymes/01. Restriction Enzyme>)
-- [02. Restriction Enzyme Mechanism](<02. Restriction Enzymes/02. Restriction Enzyme Mechanism>)
-- [03. Restriction Sites and Fragments](<02. Restriction Enzymes/03. Restriction Sites and Fragments>)
-- [04. In Silico Analysis](<02. Restriction Enzymes/04. In Silico Analysis>)
+- [01. Restriction Enzyme](<02. Restriction Enzymes/01. Restriction Enzyme.md>)
+- [02. Restriction Enzyme Mechanism](<02. Restriction Enzymes/02. Restriction Enzyme Mechanism.md>)
+- [03. Restriction Sites and Fragments](<02. Restriction Enzymes/03. Restriction Sites and Fragments.md>)
+- [04. In Silico Analysis](<02. Restriction Enzymes/04. In Silico Analysis.md>)
 
 ### 03. Analysis
 
 실제 프로젝트의 분석 방법과 결과, 분석의 한계 및 참고문헌을 정리한다.
 
-- [01. Analysis Method](<03. Analysis/01. Analysis Method>)
-- [02. Results and Interpretation](<03. Analysis/02. Results and Interpretation>)
-- [03. Limitation and References](<03. Analysis/03. Limitation and References>)
+- [01. Analysis Method](<03. Analysis/01. Analysis Method.md>)
+- [02. Results and Interpretation](<03. Analysis/02. Results and Interpretation.md>)
+- [03. Limitation and References](<03. Analysis/03. Limitation and References.md>)
+
+### 04. Code and Data
+
+프로젝트에서 사용한 입력 데이터와 분석 결과의 구성 및 활용 방법을 설명한다.
+
+- [01. Input Data](<04. Code and Data/01. Input Data.md>)
+- [02. Output Data](<04. Code and Data/02. Output Data.md>)
+
+**Python Analysis Codes**
+
+본 프로젝트에서는 DNA 서열 분석과 결과 시각화를 위해 두 가지 Python 코드를 사용하였다.
+
+- [플라스미드 제한효소 분석 코드.py](./플라스미드%20제한효소%20분석%20코드.py): 플라스미드 DNA 서열에서 제한효소 인식 부위를 탐색하고 절단 횟수, 절단 부위 밀도 및 예상 DNA 절편 길이를 계산한다.
+- [make_graphs.py](./make_graphs.py): 분석 결과 CSV 파일을 이용하여 제한효소별 절단 횟수, 절단 부위 밀도 및 예상 DNA 절편 길이 분포 그래프를 생성한다.
 
 ## 4. Analysis Information
 
