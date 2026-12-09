@@ -24,25 +24,25 @@
 
 DNA와 플라스미드의 기본적인 구조 및 특징을 설명한다.
 
-- [01. DNA](01.%20DNA%20and%20Plasmid/01.%20DNA.md)
-- [02. Plasmid](01.%20DNA%20and%20Plasmid/02.%20Plasmid.md)
+- [01. DNA](<01. DNA and Plasmid/01. DNA>)
+- [02. Plasmid](<01. DNA and Plasmid/02. Plasmid>)
 
 ### 02. Restriction Enzymes
 
 제한효소의 기본 개념과 DNA 인식 및 절단 원리, 절단 위치와 절편 분석 방법을 설명한다.
 
-- [01. Restriction Enzyme](02.%20Restriction%20Enzymes/01.%20Restriction%20Enzyme.md)
-- [02. Restriction Enzyme Mechanism](02.%20Restriction%20Enzymes/02.%20Restriction%20Enzyme%20Mechanism.md)
-- [03. Restriction Sites and Fragments](02.%20Restriction%20Enzymes/03.%20Restriction%20Sites%20and%20Fragments.md)
-- [04. In Silico Analysis](02.%20Restriction%20Enzymes/04.%20In%20Silico%20Analysis.md)
+- [01. Restriction Enzyme](<02. Restriction Enzymes/01. Restriction Enzyme>)
+- [02. Restriction Enzyme Mechanism](<02. Restriction Enzymes/02. Restriction Enzyme Mechanism>)
+- [03. Restriction Sites and Fragments](<02. Restriction Enzymes/03. Restriction Sites and Fragments>)
+- [04. In Silico Analysis](<02. Restriction Enzymes/04. In Silico Analysis>)
 
 ### 03. Analysis
 
 실제 프로젝트의 분석 방법과 결과, 분석의 한계 및 참고문헌을 정리한다.
 
-- [01. Analysis Method](03.%20Analysis/01.%20Analysis%20Method.md)
-- [02. Results and Interpretation](03.%20Analysis/02.%20Results%20and%20Interpretation.md)
-- [03. Limitation and References](03.%20Analysis/03.%20Limitation%20and%20References.md)
+- [01. Analysis Method](<03. Analysis/01. Analysis Method>)
+- [02. Results and Interpretation](<03. Analysis/02. Results and Interpretation>)
+- [03. Limitation and References](<03. Analysis/03. Limitation and References>)
 
 ## 4. Analysis Information
 
