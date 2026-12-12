@@ -1,0 +1,31 @@
+﻿species,source_fasta,length_bp,BamHI,EcoRI,HindIII
+Aeromonas salmonicida,Aeromonas salmonicida plasmid pRAS3.2.fasta,11823,1,1,2
+Aeromonas salmonicida subsp. salmonicida,Aeromonas salmonicida subsp. salmonicida plasmid pRAS3.1.fasta,11851,1,1,1
+Agrobacterium tumefaciens,Agrobacterium tumefaciens plasmid pTi-SAKURA.fasta,206479,46,65,63
+Bacillus cereus,Bacillus cereus plasmid pBC16.fasta,4630,1,2,0
+Bacillus subtilis,Bacillus subtilis plasmid p1414.fasta,7949,1,2,7
+Bacillus subtilis,Bacillus subtilis plasmid pTA1015.fasta,5807,2,2,4
+Bacillus subtilis,Bacillus subtilis plasmid pTA1040.fasta,7837,0,4,3
+Bacillus subtilis,Bacillus subtilis plasmid pTA1060.fasta,8737,1,2,6
+Bifidobacterium breve,Bifidobacterium breve plasmid pCIBb1.fasta,5750,0,0,0
+Butyrivibrio fibrisolvens,Butyrivibrio fibrisolvens plasmid pOM1.fasta,2804,0,1,4
+Escherichia coli,Escherichia coli plasmid pKL1.fasta,1549,0,0,0
+Fusobacterium nucleatum,Fusobacterium nucleatum plasmid pKH9.fasta,4975,0,0,1
+Fusobacterium nucleatum,Fusobacterium nucleatum plasmid pPA52.fasta,6281,0,1,3
+Klebsiella pneumoniae,Klebsiella pneumoniae plasmid pKlebB-k1780.fasta,5258,1,0,1
+Lactiplantibacillus plantarum,Lactiplantibacillus plantarum plasmid pLTK2.fasta,2295,0,2,3
+Lactobacillus acidophilus,Lactobacillus acidophilus plasmid pLA103.fasta,13913,2,4,9
+Lactobacillus plantarum,Lactobacillus plantarum plasmid pC30il.fasta,2140,0,1,2
+Lactococcus lactis,Lactococcus lactis plasmid pIL105.fasta,8506,0,0,0
+Lactococcus lactis subsp. lactis,Lactococcus lactis subsp. lactis plasmid pCD4.fasta,6094,0,3,1
+Limosilactobacillus reuteri subsp. rodentium,Limosilactobacillus reuteri subsp. rodentium plasmid pGT232.fasta,5113,2,4,2
+Proteus vulgaris,Proteus vulgaris plasmid pPvu1.fasta,4675,0,1,2
+Pseudomonas putida,Pseudomonas putida plasmid pWW0.fasta,116580,31,31,19
+Salmonella enterica subsp. enterica serovar Typhimurium,Salmonella enterica subsp. enterica serovar Typhimurium plasmid R46.fasta,50969,4,5,4
+Staphylococcus aureus,Staphylococcus aureus plasmid pSK3.fasta,1658,0,1,0
+Staphylococcus aureus,Staphylococcus aureus plasmid pSK6.fasta,1551,0,0,0
+Staphylococous aureus,Staphylococous aureus plasmid pT181.fasta,4439,0,0,3
+Streptococcus agalactiae,Streptococcus agalactiae plasmid pLS1.fasta,4408,0,1,1
+Streptococcus thermophilus,Streptococcus thermophilus plasmid pER35.fasta,9531,1,4,6
+Streptomyces flavovirens,Streptomyces flavovirens plasmid pSN22.fasta,11046,2,0,0
+scherichia coli,scherichia coli plasmid CloDF13.fasta,9957,2,0,0
