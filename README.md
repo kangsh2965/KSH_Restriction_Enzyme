@@ -44,7 +44,7 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명
 - [01. Analysis Method](<03. Analysis/01. Analysis Method.md>)
 - [02. Results and Interpretation](<03. Analysis/02. Results and Interpretation.md>)
 - [03. Limitation and References](<03. Analysis/03. Limitation and References.md>)
-- [04. Expanded_Results.md](<./03. Analysis/04. Expanded_Results.md>)
+- [04. Expanded_Results.md](<03. Analysis/04. Expanded Results.md>)
 ### 04. Code and Data
 
 프로젝트에서 사용한 입력 데이터와 분석 결과의 구성 및 활용 방법을 설명
@@ -133,7 +133,7 @@ HindIII는 전체 절단 횟수가 17,825회로 가장 많았으며, BamHI는 6,
 초기 30개 플라스미드 분석에서 확인한 제한효소별 절단 패턴의 차이가 더 많은 플라스미드와 다양한 세균 종을 대상으로 한 확장 분석에서도 관찰됨을 보여준다.
 
 그 외에 플라스미드를 확장하여 진행한 분석 결과는 
- [04. Expanded_Results.md](<./03. Analysis/04. Expanded_Results.md>) 에서 확인할 수 있다.
+ [04. Expanded_Results.md](<03. Analysis/04. Expanded Results.md>) 에서 확인할 수 있다.
 
 ---
 ## 7. Tools and Libraries
