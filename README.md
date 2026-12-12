@@ -63,12 +63,19 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명한다.
 | 항목 | 내용 |
 |---|---|
 | 분석 대상 | Bacterial plasmids |
-| 플라스미드의   | 30 |
-| 데이터 출처 | NCBI |
+| 초기 분석 플라스미드 수 | 30개 |
+| 확장 분석 플라스미드 수 | 최대 1,000개 |
+| 분석 대상 세균 종 | 10종 |
+| 데이터 출처 | NCBI Nucleotide |
 | 서열 파일 형식 | FASTA, GenBank |
 | DNA 구조 | Circular DNA |
 | 분석 방법 | In Silico Analysis |
 | 프로그래밍 언어 | Python |
+| 사용 라이브러리 | Biopython, pandas, matplotlib |
+| 제한효소 | EcoRI, BamHI, HindIII |
+| 분석 항목 | 제한효소 절단 부위 수, 절편 크기, 절단 패턴 |
+| 데이터 수집 방법 | NCBI Entrez를 이용한 자동 수집 |
+| 데이터 관리 | Git, Git LFS |
 
 ### Restriction Enzymes
 
@@ -136,7 +143,84 @@ HindIII는 전체 절단 횟수가 147회로 가장 많았으며, BamHI는 98회
 또한 생물정보학 도구를 활용하여 실제 실험 전에 예상되는 제한효소 절단 결과를 분석할 수 있다는 점에서 의미가 있다.
 
 ---
+## 10. Expanded Analysis: 1,000 Plasmids
 
-**Project:** Plasmid Restriction Enzyme Analysis  
-**Method:** Python-based In Silico Analysis  
-**Database:** NCBI
+초기 분석을 확장하여 10종의 세균에서 유래한 플라스미드 DNA 서열을 수집하였다.
+
+- 분석 대상: 10종의 세균
+- 수집 목표: 종별 최대 100개
+- 전체 수집 결과: 1,000개 플라스미드
+- 데이터 출처: NCBI Nucleotide
+- 수집 방법: Python Entrez 자동 수집
+- 저장 형식: FASTA
+
+## 11. Data Analysis Parameters
+
+### 11.1 Restriction Site Frequency
+
+플라스미드의 길이가 서로 다르기 때문에 단순한 절단 횟수만으로 제한효소 인식 서열의 빈도를 비교하기 어렵다.
+
+따라서 플라스미드 길이를 고려하여 1 kb당 제한효소 절단 부위 수를 계산한다.
+
+**Cutting Site Density**
+
+Cutting Site Density = Number of Restriction Sites / Plasmid Length (kb)
+
+이를 통해 플라스미드 크기의 차이를 고려한 제한효소 인식 서열의 분포를 비교할 수 있다.
+
+### 11.2 Restriction Fragment Length
+
+제한효소가 인식 서열을 절단하는 위치를 기준으로 DNA 절편의 크기를 계산한다.
+
+원형 DNA의 경우 마지막 절단 위치와 첫 번째 절단 위치 사이의 구간도 고려해야 한다.
+
+각 절편의 길이를 합산하면 원래 플라스미드 DNA의 전체 길이와 일치해야 한다.
+
+## 12. Expected Output Files
+
+확장 분석이 완료되면 다음과 같은 결과 파일을 생성할 예정이다.
+
+| File Name | Description |
+|---|---|
+| restriction_summary.csv | 플라스미드별 제한효소 절단 결과 요약 |
+| cut_count_table.csv | 제한효소별 절단 횟수 |
+| density_table.csv | 플라스미드 길이를 고려한 절단 빈도 |
+| fragment_lengths.csv | 제한효소 절단에 따른 DNA 절편 크기 |
+| species_summary.csv | 세균 종별 분석 결과 요약 |
+| restriction_graphs.png | 제한효소 분석 결과 그래프 |
+
+## 13. Limitations
+
+본 프로젝트는 컴퓨터 기반의 DNA 서열 분석이므로 실제 실험에서 나타나는 모든 변수를 반영하지는 못한다.
+
+### 13.1 In Silico Analysis
+
+본 분석은 DNA 염기서열을 기반으로 제한효소의 인식 부위와 예상 절단 위치를 계산한 것이다.
+
+따라서 실제 제한효소 반응에서 발생할 수 있는 효소 활성 차이나 실험 조건의 영향을 직접적으로 확인할 수 없다.
+
+### 13.2 DNA Methylation
+
+세균의 DNA 메틸화 상태에 따라 일부 제한효소의 절단 활성이 영향을 받을 수 있다.
+
+그러나 본 프로젝트의 기본 분석은 염기서열에 존재하는 제한효소 인식 부위를 기준으로 하므로 메틸화에 따른 실제 절단 여부를 완전히 반영하지 못한다.
+
+### 13.3 Sequence Quality
+
+NCBI 데이터베이스에 등록된 서열이라도 서열의 완전성이나 품질에 차이가 있을 수 있다.
+
+따라서 불완전하거나 유효하지 않은 서열은 분석 결과에 영향을 줄 수 있다.
+
+### 13.4 Plasmid Size
+
+플라스미드마다 DNA 길이가 다르므로 단순 절단 횟수만으로 제한효소 인식 서열의 빈도를 비교하는 데에는 한계가 있다.
+
+이를 보완하기 위해 플라스미드 길이를 고려한 1 kb당 절단 부위 수를 함께 분석한다.
+
+### 13.5 Database Sampling Bias
+
+NCBI에 등록된 플라스미드 데이터는 실제 자연계에 존재하는 모든 플라스미드를 대표하지 않는다.
+
+또한 데이터 수집 조건과 데이터베이스 등록 현황에 따라 특정 세균 종의 플라스미드가 상대적으로 많이 포함될 가능성이 있다.
+
+
