@@ -55,8 +55,9 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명
 **Python Analysis Codes**
 
 프로젝트에서는 DNA 서열 분석과 결과 시각화를 위해 아래의 Python 코드를 사용하였다.
-**py -m pip install biopython pandas matplotlib을 터미널에서 입력한 후 
-코드를 저장한 위치로 가서 py '.\expanded_플라스미드 제한효소 분석 코드.py' 입력하여 코드 실행**
+
+<span style="color:blue">**py -m pip install biopython pandas matplotlib을 터미널에서 입력한 후 
+코드를 저장한 위치로 가서 py '.\expanded_플라스미드 제한효소 분석 코드.py' 입력하여 코드 실행**</span>
 
 - [플라스미드 제한효소 분석 코드.py](./플라스미드%20제한효소%20분석%20코드.py)
 - [expanded_플라스미드 제한효소 분석 코드.py](./expanded_플라스미드%20제한효소%20분석%20코드.py) : 플라스미드 DNA 서열에서 제한효소 인식 부위를 탐색하고 절단 횟수, 절단 부위 밀도 및 예상 DNA 절편 길이를 계산한다.  
