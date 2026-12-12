@@ -56,7 +56,7 @@ DNA와 플라스미드의 기본적인 구조 및 특징을 설명
 
 프로젝트에서는 DNA 서열 분석과 결과 시각화를 위해 아래의 Python 코드를 사용하였다.
 
-> ** Python 실행 방법**
+>  Python 실행 방법
 >
 > 1. 터미널에서 `py -m pip install biopython pandas matplotlib` 입력
 > 2. 코드가 저장된 위치로 이동
