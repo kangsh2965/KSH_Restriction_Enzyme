@@ -1,1 +1,0 @@
-01_Input_Data/plasmids_1000.fasta filter=lfs diff=lfs merge=lfs -text
