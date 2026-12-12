@@ -136,6 +136,7 @@ HindIII는 전체 절단 횟수가 17,825회로 가장 많았으며, BamHI는 6,
 ---
 플라스미드를 확장하여 진행한 분석 결과는 
 [분석 결과.md](./expanded_Results/분석 결과.md) 에서 확인할 수 있다.
+
 ---
 ## 7. Tools and Libraries
 
